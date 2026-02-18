@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>HmxCord</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="logo">H</div>
+    <div class="server">💬</div>
+  </div>
+
+  <!-- Channels -->
+  <div class="channels">
+    <h3>Text Channels</h3>
+    <div class="channel active"># allgemein</div>
+    <div class="channel"># gaming</div>
+
+    <h3>Voice Channels</h3>
+    <div class="voice-channel" onclick="joinVoice('Lobby')">🎙️ Lobby</div>
+    <div id="voiceUsers" class="voice-users"></div>
+  </div>
+
+  <!-- Chat Area -->
+  <div class="chat">
+    <div id="messages" class="messages"></div>
+    <div class="inputbar">
+      <input id="msg" placeholder="Nachricht senden..." />
+      <button onclick="send()">➤</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
